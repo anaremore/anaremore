@@ -4,4 +4,4 @@ Most repos here run on a written [agent workflow contract (`AGENTS.md`)](https:/
 
 - **[Chord](https://chordbrowser.com)**: Open-source desktop browser with vertical workspaces and a local AI assistant running on your own Claude Code, Codex, or Ollama install.
 - **[Centerpiece](https://github.com/anaremore/centerpiece-ai)**: Local-first personal AI assistant in Rust with encrypted phone pairing and type-enforced local vs. cloud privacy routing.
-- **[Lines](https://linesterminal.com)**: Native Rust futures charting, DOM, and paper-trading terminal with exact-integer price math.
+- **[Lines](https://linesterminal.com)**: Native Rust futures charting, DOM, and trading terminal.
